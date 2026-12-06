@@ -1,3 +1,21 @@
+// let nameStudent = "Fathia";
+// console.log(`Hello, ${nameStudent}! Bon arrivee.`);
+
+// function greetingStudent(nameStudent){
+//     console.log(`Hello, ${nameStudent}! Bon arrivee.`);
+// }
+
+// console.log(greetingStudent("Fathia"));
+
+//A function can have more than one parameter.
+function greetingStudent(nameStudent, ageStudent, gradeStudent){
+    console.log(`Hello, ${nameStudent}! You are ${ageStudent} years old and in grade ${gradeStudent}.`);
+}
+
+console.log(greetingStudent("Fathia", 10, 5));
+
+
+
 //declare a function to add two numbers
 function add(a, b){
     return a + b;
